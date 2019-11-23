@@ -1,1 +1,1 @@
-Welcome to the lighthouse-plugin-typetalk wiki!
+- [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse)
