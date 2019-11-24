@@ -1,3 +1,4 @@
 - [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse)
 - [Lighthouse plugin recipe](https://github.com/GoogleChrome/lighthouse/tree/master/docs/recipes/lighthouse-plugin-example)
 - [marco-genova-ntt/lighthouse-score-for-slack](https://github.com/marco-genova-ntt/lighthouse-score-for-slack)
+- [npm-package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
